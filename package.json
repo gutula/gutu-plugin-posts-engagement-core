@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/posts-engagement-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/posts-engagement-core/src/host-plugin/index.ts"
+  }
+}
